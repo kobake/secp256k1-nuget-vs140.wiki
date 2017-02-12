@@ -1,0 +1,3 @@
+- gsl.exe … https://github.com/KubaO/gsl/releases
+- builds\msvc\vs2015\secp256k1.sln を開き Batch Build で全ビルド
+- packaging\nuget\package.bat で nupkg 作成
